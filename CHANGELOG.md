@@ -26,3 +26,11 @@ All notable changes to this project are documented here. The format follows
 - **The `go` directive is 1.27.5**, the newest Go release, raised from 1.27.1. govulncheck finds
   nothing this module reaches in either; BalrogsGate's Go gate builds, tests and checks with the Go
   that `go.mod` names, so the directive is kept current.
+
+### Fixed
+
+- **`scripts/go-conform.sh` could skip the `go generate` drift check.** It tested for a directive
+  with a pipe that ended in `grep -q`, which under `pipefail` is a race: a module with a directive
+  could be taken for one without. The files are listed first now and the list is tested.
+  `scripts/structlint.sh` reads `go.mod`'s JSON from a here-string for the same reason. shellcheck
+  0.12 reports both, and the weekly pin raise brings that version.
