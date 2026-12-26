@@ -9,7 +9,8 @@ All notable changes to this project are documented here. The format follows
 
 - **The practices of the [OpenSSF](https://openssf.org/).** Its Scorecard runs every
   week and shows what it finds under *Security, Code scanning*. `SECURITY.md` says by
-  when a report is answered, and GitHub's form for a private report is switched on.
+  when a report is answered, and GitHub's form for a private report is switched on. The
+  scan reads a clone, because GitHub's archive of this repository leaves out `.github/`.
 - Repository scaffolding: layout, meta files and CI gate from the gotool family.
 - **MIT licence.** `LICENSE` (MIT, Copyright (c) 2026 Get-Sybers), the same text as gopinfo's and
   gomount's. BalrogsGate's lint tier requires the file.
