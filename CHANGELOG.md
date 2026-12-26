@@ -17,6 +17,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- CI calls BalrogsGate v0.8.0 (was v0.5.0).
 - **CI is a caller of BalrogsGate.** `.github/workflows/ci.yml` calls BalrogsGate's reusable
   workflows at a pinned release: the lint and docs tiers, the Go gate (structure, gofmt, vet, tidy,
   golangci-lint, build and test on two platforms, a build for `linux/amd64`, `darwin/arm64` and
